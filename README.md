@@ -10,7 +10,7 @@ A pixel-accurate, light-theme replica of the **Fincatch Mobile Bank** fintech la
 |------|--------|
 | **Purpose** | Static replica of [Fincatch Mobile Bank](https://escrow.webcrack.ng/fincatch/) for design reference and learning |
 | **Tech** | HTML5, CSS3, vanilla JavaScript |
-| **Font** | Inter (Google Fonts) |
+| **Font** | Plus Jakarta Sans (Google Fonts) |
 | **Theme** | Light; teal (#86e2d1), yellow (#facc15), dark (#1a1a1a) |
 | **Files** | `index.html` (structure + content), `styles.css` (layout + theme), `script.js` (tabs + mobile menu) |
 | **Run** | Open `index.html` in a browser, or use `npx serve .` / Live Server |
@@ -70,7 +70,7 @@ Fintech/
   - Teal: `#86e2d1` (tabs, Pay button, chart box)
   - Yellow: `#facc15` (Sign me in, Learn More)
   - Dark: `#1a1a1a` (Get started, headings, body)
-- **Font:** Inter (Google Fonts), fallback system UI.
+- **Font:** Plus Jakarta Sans (Google Fonts), modern tech style; fallback system UI.
 
 ---
 

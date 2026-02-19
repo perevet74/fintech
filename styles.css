@@ -12,7 +12,7 @@
   --bg-hero-start: #b8f0e8;
   --bg-hero-mid: #f5d7e3;
   --bg-hero-end: #fff5e1;
-  --font: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  --font: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --radius: 12px;
   --radius-lg: 20px;
   --shadow: 0 4px 20px rgba(0,0,0,0.08);
