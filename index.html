@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fincatch Mobile Bank — Invoicing, bill pay, and cash flow control for freelancers and small businesses. Payment solutions for today's digital economy." />
+  <title>Fincatch Mobile Bank</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 28V12l4-4h6l4 4v16M18 28V8l4-4h6l4 4v24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 28h8M18 28h8" stroke="currentColor" stroke-width="2"/></svg>
+        </span>
+        <span class="logo-text"><strong>FINCATCH</strong></span>
+        <span class="logo-sub">MOBILE<br>BANK</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <a href="contact.html" class="btn btn-dark">Get started <span class="btn-arrow">→</span></a>
+      <button class="nav-toggle nav-toggle-grid" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: two columns, headline left + text + CTA right -->
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1 class="hero-title">
+            POWERFUL <u>PAYMENT</u><br>
+            <u>SOLUTIONS</u> FOR<br>
+            TODAY'S <u>DIGITAL</u><br>
+            <u>ECONOMY</u>
+          </h1>
+        </div>
+        <div class="hero-right">
+          <p class="hero-subtitle">Invoicing, bill pay, and cash flow control for freelancers and small businesses.Invoicing, bill pay, and cash flow control for freelancers and small businesses.</p>
+          <a href="contact.html" class="btn btn-yellow">Sign me in <span class="btn-arrow dark">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paycatch: left = 3 glass cards, right = white widget with tabs + invoice -->
+    <section class="paycatch-section">
+      <div class="paycatch-bg"></div>
+      <div class="container paycatch-inner">
+        <div class="paycatch-cards">
+          <div class="glass-card card-1"><span class="card-visa">VISA</span><span class="card-num">4455 5491 6118 6164</span><span class="card-name">Edward Hunt</span></div>
+          <div class="glass-card card-2"><span class="card-visa">VISA</span><span class="card-num">4455 5491 6118 6164</span><span class="card-name">Edward Hunt</span></div>
+          <div class="glass-card card-3"><span class="card-mc"></span><span class="card-num">4455 5491 6118 6164</span><span class="card-name">Edward Hunt</span></div>
+        </div>
+        <div class="paycatch-widget">
+          <h2 class="paycatch-title">Paycatch</h2>
+          <p class="paycatch-email">paycatch contact@fincatch.com</p>
+          <div class="paycatch-tabs" role="tablist" aria-label="Payment method">
+            <button type="button" class="tab active" role="tab" aria-selected="true" id="tab-bank">Bank Transfer</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" id="tab-card">Card payment</button>
+          </div>
+          <div class="pay-options">
+            <div class="pay-option">
+              <span class="pay-icon bank"></span>
+              <span class="pay-pill free">Free</span>
+              <span class="pay-desc">Input your bank account information</span>
+            </div>
+            <div class="pay-option">
+              <span class="pay-icon card"></span>
+              <span class="pay-pill fee">2.9% fee</span>
+              <span class="pay-desc">Input your credit or debit card information</span>
+            </div>
+          </div>
+          <div class="invoice-card">
+            <span class="invoice-label">Invoice</span>
+            <span class="invoice-amount">$8,200.00</span>
+            <p class="invoice-due"><span class="icon-calendar"></span> Due June 26, 2023</p>
+            <div class="invoice-pdf"><span>INV003549.pdf</span><span class="icon-download"></span></div>
+            <button type="button" class="btn btn-teal full"><span class="pay-symbol">¥</span> Pay</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features: two white cards, yellow circle arrow, 01 Invoicing / 02 Bill Pay -->
+    <section class="features-section">
+      <div class="features-bg"></div>
+      <div class="container features-inner">
+        <div class="feature-card">
+          <span class="feature-icon-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17L17 7M17 7h-6M17 7v6" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div class="feature-meta"><span class="feature-num">01</span><span class="feature-tag">Invoicing</span></div>
+          <h2 class="feature-title">Create And Send Invoices In Seconds</h2>
+          <p class="feature-desc">Welcome to our hassle-free invoicing solution, where you can streamline your billing process.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17L17 7M17 7h-6M17 7v6" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div class="feature-meta"><span class="feature-num">02</span><span class="feature-tag">Bill Pay</span></div>
+          <h2 class="feature-title">Pay Bills On Time Without Missing A Beat</h2>
+          <p class="feature-desc">Efficient Strategies for Paying Bills on Time: Never Missing a Beat in Managing Your Finances!</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17L17 7M17 7h-6M17 7v6" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div class="feature-meta"><span class="feature-num">03</span><span class="feature-tag">Flow</span></div>
+          <h2 class="feature-title">Control your Cash flow on demand</h2>
+          <p class="feature-desc">Take Charge of Your Finances: Unlocking the Power to Control Your Cash Flow On Demand</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA: left = headline + Learn More, right = teal bar chart + I'm a small business -->
+    <section class="cta-section">
+      <div class="container cta-inner">
+        <div class="cta-left">
+          <h2 class="cta-title">NO MORE HOOPS TO JUMP THROUGH, JUST PURE JUMPING FOR JOY.</h2>
+          <p class="cta-text">Design a financial operating system that works for your business.</p>
+          <a href="services.html" class="btn btn-yellow">Learn More <span class="btn-arrow dark">→</span></a>
+        </div>
+        <div class="cta-right">
+          <div class="chart-box">
+            <div class="chart-bars">
+              <span class="bar"></span><span class="bar"></span><span class="bar highlight"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+          </div>
+          <p class="cta-desc">Simplify your finance stack and build a better payments workflow. Use the all-in-one platform to manage invoicing and bill pay in a single, streamlined ledger.</p>
+          <a href="small-businesses.html" class="cta-link">I'M A SMALL BUSINESS <span class="circle-arrow"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audience: I'm a freelancer / I'm a small business (with first card content) -->
+    <section class="audience-section">
+      <div class="container audience-inner">
+        <div class="audience-card">
+          <p class="audience-text">Get paid fast and keep all the money you earn. Simplify your invoicing process, say goodbye to transaction fees, and make payments a breeze for your customers.</p>
+          <a href="freelancers.html" class="audience-cta">I'm a freelancer</a>
+        </div>
+        <div class="audience-card">
+          <p class="audience-text">Simplify your finance stack and build a better payments workflow. Use the all-in-one platform to manage invoicing and bill pay in a single, streamlined ledger.</p>
+          <a href="small-businesses.html" class="audience-cta">I'm a small business</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Fincatch -->
+    <section class="why-section">
+      <div class="container">
+        <h2 class="section-title">Why they prefer Fincatch</h2>
+        <div class="why-grid">
+          <div class="why-card"><span class="why-label">Quick Support</span></div>
+          <div class="why-card highlight why-card-180">
+            <span class="why-big">180+</span>
+            <span class="why-label">We are in the 180 + countries in the world</span>
+            <div class="why-flags" aria-hidden="true">
+              <span class="flag-circle" title="United Kingdom">🇬🇧</span>
+              <span class="flag-circle" title="Germany">🇩🇪</span>
+              <span class="flag-circle" title="Sweden">🇸🇪</span>
+              <span class="flag-circle" title="Barbados">🇧🇧</span>
+              <span class="flag-circle" title="Australia">🇦🇺</span>
+              <span class="flag-circle" title="Angola">🇦🇴</span>
+            </div>
+          </div>
+          <div class="why-card"><span class="why-label">Digital Visa card</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Discover: teal Meet With Team card + accordion -->
+    <section class="discover-section">
+      <div class="container discover-inner">
+        <h2 class="discover-title">DISCOVER A REVOLUTIONARY APPROACH TO STREAMLINE YOUR IVOICING AND BILL PAYMENT PROCESS</h2>
+        <div class="discover-hero-card">
+          <div class="discover-profiles">
+            <span class="mini-profile"></span>
+            <span class="mini-profile"></span>
+            <span class="mini-profile"></span>
+            <span class="mini-profile mini-profile-add" aria-hidden="true">+</span>
+          </div>
+          <a href="contact.html" class="btn btn-dark btn-meet">MEET WITH TEAM <span class="btn-arrow">→</span></a>
+        </div>
+        <div class="discover-accordion">
+          <div class="discover-accordion-item is-open">
+            <button type="button" class="discover-accordion-head" aria-expanded="true">
+              <span class="discover-accordion-icon"></span>
+              <h3>Pay and get paid on your terms</h3>
+              <span class="discover-accordion-chevron" aria-hidden="true">∧</span>
+            </button>
+            <div class="discover-accordion-body">
+              <p>Take control of your finances. Pay and get paid on your terms. No more waiting, no more hassle. Empower yourself today.</p>
+            </div>
+          </div>
+          <div class="discover-accordion-item">
+            <button type="button" class="discover-accordion-head" aria-expanded="false">
+              <span class="discover-accordion-icon icon-hand"></span>
+              <h3>Control your customer experience</h3>
+              <span class="discover-accordion-chevron" aria-hidden="true">∨</span>
+            </button>
+            <div class="discover-accordion-body">
+              <p>Own your customer experience. Every interaction matters. From start to finish, ensure excellence, reflect your brand, and foster loyalty.</p>
+            </div>
+          </div>
+          <div class="discover-accordion-item">
+            <button type="button" class="discover-accordion-head" aria-expanded="false">
+              <span class="discover-accordion-icon icon-people"></span>
+              <h3>Expand your book of business</h3>
+              <span class="discover-accordion-chevron" aria-hidden="true">∨</span>
+            </button>
+            <div class="discover-accordion-body">
+              <p>Grow your client base. Reach new markets, seize opportunities, and elevate your business to new heights.</p>
+            </div>
+          </div>
+          <div class="discover-accordion-item">
+            <button type="button" class="discover-accordion-head" aria-expanded="false">
+              <span class="discover-accordion-icon icon-sync"></span>
+              <h3>Automate your workflows</h3>
+              <span class="discover-accordion-chevron" aria-hidden="true">∨</span>
+            </button>
+            <div class="discover-accordion-body">
+              <p>Streamline operations. Automate workflows for efficiency, productivity, and peace of mind.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section class="blog-section">
+      <div class="container">
+        <h2 class="section-title">our growing content library</h2>
+        <a href="blog.html" class="blog-link">See Our Use Cases</a>
+      </div>
+    </section>
+
+    <section class="talk-section">
+      <div class="container">
+        <h2 class="section-title">WANNA TALK?</h2>
+        <p class="talk-subtitle">How Accepting Credit Card Payments Can Help Your Business Grow</p>
+        <span class="talk-tag">GUIDES</span>
+        <span class="talk-banner">UNPREDICTABLE</span>
+        <h3 class="talk-headline">GROWING YOUR BUSINESS IN A UNPREDICTABLE</h3>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-card-img"></div>
+            <div class="blog-card-overlay">
+              <span class="blog-date">03 january 2023</span>
+              <span class="blog-author">Gomez Olebar</span>
+              <h4>Growing Your Business in an Unpredictable Economy</h4>
+              <a href="blog.html" class="blog-read">Read More <span class="circle-arrow blog-arrow"></span></a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-card-img"></div>
+            <div class="blog-card-overlay">
+              <span class="blog-date">03 january 2023</span>
+              <span class="blog-author">Gomez Olebar</span>
+              <h4>How Accepting Credit Card Payments Can Help</h4>
+              <a href="blog.html" class="blog-read">Read More <span class="circle-arrow blog-arrow"></span></a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-card-img"></div>
+            <div class="blog-card-overlay">
+              <span class="blog-date">03 january 2023</span>
+              <span class="blog-author">Gomez Olebar</span>
+              <h4>Growing Your Business in an Unpredictable Economy</h4>
+              <a href="blog.html" class="blog-read">Read More <span class="circle-arrow blog-arrow"></span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo footer-logo">
+          <span class="logo-icon"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 28V12l4-4h6l4 4v16M18 28V8l4-4h6l4 4v24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 28h8M18 28h8" stroke="currentColor" stroke-width="2"/></svg></span>
+          <span class="logo-text"><strong>FINCATCH</strong></span>
+          <span class="logo-sub">MOBILE BANK</span>
+        </a>
+        <p>Fincatch Mobile Bank is a financial technology company offering invoicing, bill pay, and cash flow tools for freelancers and small businesses. Banking services are provided. A Member FDIC.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col"><h4>Solutions</h4><a href="freelancers.html">Freelancers</a><a href="small-businesses.html">Small businesses</a><a href="customers.html">Customers</a><a href="pricing.html">Pricing</a></div>
+        <div class="footer-col"><h4>Features</h4><a href="invoicing.html">Invoicing</a><a href="bill-pay.html">Bill Pay</a><a href="flow.html">Flow</a><a href="integrations.html">Integrations</a></div>
+        <div class="footer-col"><h4>Education</h4><a href="blog.html">Blog</a><a href="ebooks.html">e-Books</a><a href="guides.html">Guides</a><a href="templates.html">Templates</a><a href="fincatch-mobile-bank.html">Fincatch Mobile Bank</a></div>
+        <div class="footer-col"><h4>Company</h4><a href="about.html">About</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><a href="question.html">Question</a></div>
+      </div>
+      <div class="footer-bottom">
+        <a href="index.html">Home Page</a><a href="customers.html">Customers</a><a href="pricing.html">Pricing</a><a href="blog.html">Blog & Article</a><a href="contact.html">Contact us</a>
+        <p class="copyright">Copyright © 2025 all right reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
